@@ -1,0 +1,313 @@
+.nothing-cateogory-pages-veg {
+  height: 95px;
+}
+
+.nothing-cateogory-pages-below-veg {
+  height: 50px;
+}
+
+/* VegetablePage.css */
+
+/* Style for the main container */
+.products-container-veg {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 10px;
+}
+
+/* Style for individual product items */
+.products-item-veg {
+  background: #dce9de;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  min-height: 380px;
+  margin-left: 20px;
+  overflow: auto;
+}
+
+/* Prevent layout shift: reserve space below image for controls */
+.products-item-veg-controls {
+  margin-top: 8px;
+}
+
+.product-item-veg:hover {
+  transform: translateY(-5px); /* Lifts the product item slightly on hover */
+}
+
+/* Style for product images */
+.products-item-veg img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  width: 200px;
+  height: 180px;
+}
+
+.product-item-veg-link img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Style for product names */
+.products-item-veg p {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #333;
+}
+
+.product-item-veg-link p {
+  margin: 8px 0;
+  font-weight: 600;
+  text-align: center;
+}
+
+.products-details-veg img {
+  max-width: 200px; /* Ensures the image doesn't exceed the width of its container */
+  height: 200px; /* Maintains the image's aspect ratio */
+  max-height: 100px;
+  border-radius: 10px; /* Set a maximum height for the product images */
+}
+
+/* You can add more styles or modify the existing ones as per your design requirements */
+.product-btn-veg {
+  background-color: none;
+}
+
+.search-container-veg {
+  margin: 20px 10px 20px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  width: 1000px;
+  /* Change background color as needed */
+}
+
+/* Style for the "Add Products" button */
+.add-products-button {
+  background-color: #79ac78; /* Change background color as needed */
+  border: none;
+  border-radius: 5px;
+  color: white;
+  padding: 10px 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+  width: 200px;
+  margin-left: 30px;
+}
+
+.add-products-button:hover {
+  background-color: #79ac78; /* Darker shade on hover */
+}
+/* Style for the search input */
+.search-input-veg {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px; /* Rounded corners on the left side */
+  width: 300px; /* Adjust width as needed */
+  outline: none;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.search-input-veg:focus {
+  border-color: #79ac78; /* Highlight border on focus */
+}
+
+/* Style for the search button */
+.search-button-veg {
+  background-color: #79ac78;
+  border: none;
+  border-radius: 0 5px 5px 0; /* Rounded corners on the right side */
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  width: auto;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.search-button-veg:hover {
+  background-color: #79ac78; /* Darker shade on hover */
+}
+
+.make-order-button-veg {
+  background-color: #79ac78;
+  justify-content: right;
+  margin-left: 30px;
+  align-items: center;
+  width: 170px;
+}
+
+.product-item-veg-link {
+  text-decoration: none;
+}
+
+.veg-title {
+  margin: 14px 0 10px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+  text-align: center;
+  color: #2c3d30;
+}
+
+.card-actions {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(44, 61, 48, 0.25);
+  background: rgba(255, 255, 255, 0.85);
+  color: #2c3d30;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.icon-button.delete {
+  border-color: rgba(180, 60, 60, 0.35);
+  color: #7a1f1f;
+  background: rgba(255, 240, 240, 0.9);
+}
+
+.icon-button:hover {
+  filter: brightness(0.98);
+  transform: translateY(-1px);
+}
+
+.icon-button:active {
+  transform: translateY(0);
+}
+
+/* Details section: stack rows */
+.veg-details {
+  display: grid;
+  grid-template-columns: 1fr; /* single column: Qty (top), Price (bottom) */
+  gap: 8px;
+  padding: 10px 12px;
+  background: #e7f1e9;
+  border: 1px solid rgba(44,61,48,0.08);
+  border-radius: 10px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.detail-label { color: #5b7560; font-weight: 600; }
+
+.detail-value { color: #1f2b22; font-weight: 700; }
+
+/* Edit section */
+.veg-edit {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f2f7f4;
+  border: 1px solid rgba(44, 61, 48, 0.08);
+  border-radius: 10px;
+}
+
+.edit-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.edit-label {
+  font-size: 12px;
+  color: #607d6b;
+  font-weight: 600;
+}
+
+.input {
+  height: 34px;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Primary/secondary buttons inside cards */
+.products-item-veg .add-products-button {
+  background: #6fa878;
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 8px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.products-item-veg .add-products-button:hover {
+  filter: brightness(0.98);
+}
+
+.products-item-veg .make-order-button-veg {
+  background: #cfdacf;
+  border: 1px solid rgba(44, 61, 48, 0.15);
+  color: #2c3d30;
+  font-weight: 700;
+  border-radius: 8px;
+  height: 38px;
+  cursor: pointer;
+}
+
+/* Modal overlay & dialog */
+.veg-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.veg-modal {
+  width: 90%;
+  max-width: 640px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  padding: 20px;
+}
+
+.veg-modal h3 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #223427;
+}
+
+.veg-modal-sub {
+  margin: 0 0 14px;
+  color: #5c7561;
+}
+
+.veg-modal .edit-row { grid-template-columns: 1fr 1fr; }
+.veg-modal .edit-actions { justify-content: flex-end; }

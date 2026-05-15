@@ -1,0 +1,336 @@
+.nothing {
+  width: 100%;
+  height: 74px;
+}
+
+.crop-container {
+  width: 100%;
+  height: 455px;
+  overflow: hidden;
+}
+
+.crop-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* This property sets the alignment to the top */
+}
+/* FarmerPage.css */
+.type-writer-container {
+  position: absolute;
+  top: 25%; /* Adjust as needed */
+  left: 10%; /* Adjust as needed */
+
+  max-width: 40%;
+  display: flex;
+}
+
+.writer {
+  font-size: 25px; /* Adjust font size */
+  font-weight: 700;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.categories-div {
+  margin: 20px 0 20px 0;
+
+  width: auto;
+}
+.first-word {
+  font-size: 24px;
+  color: black;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+.second-word {
+  font-size: 24px;
+  color: #79ac78;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+.request-product {
+  padding: 10px 15px; /* Adjust padding to reduce width */
+  border-radius: 10px;
+  background-color: hsl(49, 37%, 62%);
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  max-width: 250px; /* Set a maximum width */
+  overflow: hidden; /* Hide any content that exceeds the max-width */
+  white-space: nowrap; /* Prevent wrapping of text */
+  margin: 0;
+}
+.plus {
+  font-size: 25px;
+  font-weight: 500px;
+  margin-right: 10px;
+}
+
+/* Add this style to your CSS file */
+.product-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px; /* Adjust as needed, or use 'space-around' or 'space-evenly' */
+}
+.go-to-page {
+  font-size: 25px;
+  font-weight: 500px;
+  margin-right: 10px;
+  width: auto;
+  height: 50px;
+}
+
+/* SellerPage styles */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  padding: 0 24px;
+}
+
+.seller-product-card {
+  background: #e8f1ea;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.seller-product-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.seller-product-name {
+  margin: 12px 0 10px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #243628;
+  text-align: center;
+}
+
+.seller-product-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #2a3c2f;
+  font-weight: 600;
+  padding: 10px 12px;
+  background: #dff0e4;
+  border: 1px solid rgba(44,61,48,0.08);
+  border-radius: 10px;
+}
+
+.seller-product-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.supply-button {
+  flex: 1;
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  background: #6fa878;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cart-button {
+  flex: 1;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid rgba(44,61,48,0.15);
+  background: #cfdacf;
+  color: #2c3d30;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.empty-note {
+  padding: 10px 16px;
+  color: #5c7561;
+}
+
+/* Category filter buttons */
+.seller-category-filter {
+  display: flex;
+  gap: 14px;
+  padding: 0 24px 16px;
+}
+
+.seller-category-button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(44,61,48,0.2);
+  background: #f4faf6;
+  color: #2c3d30;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 150ms ease;
+}
+
+.seller-category-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  background: #e9f4ee;
+}
+
+.seller-category-button.active {
+  background: #6fa878;
+  color: #fff;
+  border-color: #6fa878;
+  box-shadow: 0 8px 16px rgba(111,168,120,0.35);
+}
+
+/* Unified card styles */
+.seller-category-filter { display:flex; gap:8px; justify-content:center; margin-bottom:12px; }
+.seller-category-button { padding:8px 12px; border-radius:6px; border:1px solid #d1d5db; background:#fff; }
+.seller-category-button.active { background:#0ea5e9; color:#fff; border-color:#0ea5e9; }
+
+.products-grid,
+.orders-container { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); 
+  gap: 16px; 
+}
+
+/* Base card: use same dimensions for all */
+.seller-product-card,
+.order-item,
+.order-item1 { 
+  display: flex; 
+  flex-direction: column; 
+  background: #fff; 
+  border: 1px solid #e5e7eb; 
+  border-radius: 10px; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06); 
+  padding: 12px; 
+  min-height: 360px; 
+}
+
+/* Title and meta spacing */
+.seller-product-name { margin: 8px 0 4px; font-size: 1rem; }
+.seller-product-meta { display:flex; justify-content:space-between; color:#4b5563; margin-bottom: 8px; }
+.seller-product-actions { margin-top:auto; display:flex; gap:8px; }
+
+/* Images: consistent aspect ratio */
+.seller-product-img,
+.order-image { 
+  width: 100%; 
+  aspect-ratio: 16 / 9; 
+  object-fit: cover; 
+  border-radius: 8px; 
+}
+
+/* Status badges */
+.status-badge { 
+  display:inline-block; 
+  margin-top:8px; 
+  padding:4px 10px; 
+  border-radius:999px; 
+  font-size:0.85rem; 
+  font-weight:600; 
+  background:#e5e7eb; 
+  color:#111827; 
+}
+.status-confirmed { background:#d1fae5; color:#065f46; }
+.status-ready { background:#ffe7ba; color:#8a5800; }
+.status-transit { background:#bfdbfe; color:#1e40af; }
+.status-delivered { background:#dcfce7; color:#166534; }
+.status-pending { background:#f3f4f6; color:#374151; }
+
+/* Status tracker */
+.status-tracker { display:flex; align-items:center; gap:10px; margin-top:8px; flex-wrap:wrap; }
+.tracker-step { display:flex; align-items:center; gap:6px; color:#6b7280; }
+.tracker-step.reached { color:#111827; }
+.step-dot { width:8px; height:8px; border-radius:50%; background:#d1d5db; }
+.tracker-step.reached .step-dot { background:#111827; }
+.step-sep { width:20px; height:1px; background:#d1d5db; }
+
+/* Ensure uniform spacing inside cards */
+.order-item p, .order-item1 p, .seller-product-card p { margin: 6px 0; }
+
+/* Wrapper spacing */
+.orders-wrapper { margin: 12px 0; }
+
+/* Subtle appear animation for cards */
+.seller-product-card {
+  animation: cardIn 240ms ease;
+}
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hover lift on product cards */
+.seller-product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Order button hover */
+.supply-button:hover { filter: brightness(0.98); transform: translateY(-1px); }
+.supply-button:active { transform: translateY(0); }
+
+/* My Orders section shared card layout */
+.orders-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 24px 64px;
+}
+
+.orders-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.order-item1 {
+  width: calc(25% - 24px);
+  min-width: 260px;
+  background: #fff;
+  border: 1px solid #e2e8e4;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.order-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.topic p {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 6px 16px;
+  border: 4px solid #79ac78;
+  width: 300px;
+  border-radius: 0 15px 0 15px;
+  margin: 16px 0 8px 40px;
+}
+
+.status-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px;
+}
+.status-pending { background: #fff7e6; color: #b26a00; border: 1px solid #ffd699; }
+.status-confirmed { background: #e6fff0; color: #0f8a44; border: 1px solid #b6f3cf; }

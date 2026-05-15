@@ -1,0 +1,156 @@
+.crop-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.crop-modal-content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  width: 90%;
+  max-width: 450px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.crop-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #555;
+}
+
+.crop-modal-close:hover {
+  color: #000;
+}
+
+.crop-modal-title {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #2e7d32;
+  text-align: center;
+}
+
+.crop-modal-loading {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+.crop-modal-section {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.crop-modal-section h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+  border-bottom: 2px solid #4caf50;
+  padding-bottom: 5px;
+}
+
+.crop-modal-section p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.crop-modal-buyers-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.crop-modal-buyers-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.crop-modal-buyers-list li:last-child {
+  border-bottom: none;
+}
+
+.crop-modal-buyers-list li span {
+  color: #888;
+  font-size: 12px;
+}
+
+/* Actions row */
+.crop-modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-accept {
+  background: #2e7d32;
+  color: #fff;
+}
+
+.btn-reject {
+  background: #c62828;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #1976d2;
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Orders list inside modal */
+.orders-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.order-item {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: #fff;
+}
+
+.order-item h4 {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+}
+
+.order-meta {
+  font-size: 13px;
+  color: #666;
+}

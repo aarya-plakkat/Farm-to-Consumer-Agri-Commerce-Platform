@@ -1,0 +1,241 @@
+.nothing {
+  width: 100%;
+  height: 74px;
+}
+
+.crop-container {
+  width: 100%;
+  height: 455px;
+  overflow: hidden;
+}
+
+.crop-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* This property sets the alignment to the top */
+}
+/* FarmerPage.css */
+.type-writer-container {
+  position: absolute;
+  top: 25%; /* Adjust as needed */
+  left: 10%; /* Adjust as needed */
+  max-width: 30%;
+  display: flex;
+}
+
+.writer {
+  font-size: 25px; /* Adjust font size */
+  font-weight: 700;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.categories-container {
+  display: flex; /* Use flexbox for layout */
+  align-items: center; /* Center align vertically */
+  /* Spreads out the two items in the container */
+
+  /* Optional: Add some space below if needed */
+}
+
+.request-product {
+  padding: 10px 15px; /* Adjust padding to reduce width */
+  border-radius: 10px;
+  background-color: hsl(49, 37%, 62%);
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  max-width: 250px; /* Set a maximum width */
+  overflow: hidden; /* Hide any content that exceeds the max-width */
+  white-space: nowrap;
+  /* Prevent wrapping of text */
+}
+
+.request-product:hover {
+  color: black;
+}
+
+.categories-div {
+  width: auto;
+  padding-right: 30px;
+}
+.first-word {
+  font-size: 24px;
+  color: black;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+.second-word {
+  font-size: 24px;
+  color: #79ac78;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+/* Add this style to your CSS file */
+.product-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px; /* Adjust as needed, or use 'space-around' or 'space-evenly' */
+}
+.go-to-page {
+  font-size: 25px;
+  font-weight: 500px;
+  margin-right: 10px;
+  width: auto;
+  height: 50px;
+}
+
+.topic p {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 4px;
+  border: 4px solid #79ac78;
+  width: 300px;
+  padding-left: 30px;
+  border-radius: 0 15px 0 15px;
+  margin-top: 10px;
+  margin-left: 40px;
+}
+
+/* Modern Orders Layout */
+.orders-wrapper {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.orders-container { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+  gap: 24px; 
+}
+
+/* Premium Card Design */
+.order-item { 
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(0,0,0,0.05);
+  min-height: 420px;
+}
+
+.order-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.order-image { 
+  width: 100%; 
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 3px solid #79ac78;
+}
+
+/* Card Content Area */
+.order-content {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-item h3, .order-item p:first-of-type {
+  font-family: 'Outfit', 'Segoe UI', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+  margin-bottom: 4px;
+}
+
+.order-item p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin: 2px 0;
+  line-height: 1.5;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Specific Field Styling */
+.order-price {
+  font-size: 1.1rem !important;
+  font-weight: 700;
+  color: #059669 !important; /* Emerald green */
+  margin-top: 8px !important;
+  padding-top: 8px;
+  border-top: 1px dashed #e5e7eb;
+}
+
+/* Status Badges */
+.status-badge { 
+  align-self: flex-start; 
+  display: inline-block;
+  padding: 4px 12px; 
+  border-radius: 9999px; 
+  font-size: 0.8rem; 
+  font-weight: 600; 
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+.status-available { background:#ecfccb; color:#365314; }
+.status-assigned { background:#fee2e2; color:#7f1d1d; }
+.status-picked { background:#dbeafe; color:#1e3a8a; }
+.status-transit { background:#fef3c7; color:#78350f; }
+.status-delivered { background:#d1fae5; color:#064e3b; }
+
+/* Action Buttons */
+.supply-button {
+  background: linear-gradient(135deg, #79ac78 0%, #5a8c59 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 16px;
+  box-shadow: 0 4px 6px -1px rgba(121, 172, 120, 0.4);
+  text-align: center;
+}
+
+.supply-button:hover {
+  filter: brightness(1.1);
+  transform: scale(1.02);
+  box-shadow: 0 10px 15px -3px rgba(121, 172, 120, 0.5);
+}
+
+.supply-button:active {
+  transform: scale(0.98);
+}
+
+/* Empty State */
+.empty-note { 
+  grid-column: 1 / -1; 
+  text-align: center; 
+  color: #9ca3af; 
+  font-style: italic;
+  padding: 40px;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 2px dashed #e5e7eb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .orders-container { grid-template-columns: 1fr; }
+  .order-item { min-height: auto; }
+}

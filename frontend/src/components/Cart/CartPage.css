@@ -1,0 +1,18 @@
+/* Simple cart styles to match dashboard cards */
+.cart-container { padding: 16px; }
+.cart-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.cart-card { background: #fff; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); overflow: hidden; display: flex; }
+.cart-img { width: 120px; height: 120px; object-fit: cover; }
+.cart-info { padding: 12px; flex: 1; }
+.cart-name { margin: 0 0 6px; }
+.cart-meta { display: flex; gap: 12px; font-size: 14px; color: #555; margin-bottom: 8px; }
+.cart-qty { display: flex; align-items: center; gap: 8px; }
+.qty-btn { padding: 6px 10px; border: 1px solid #ddd; background: #f8f8f8; border-radius: 6px; cursor: pointer; }
+.qty-val { min-width: 24px; text-align: center; }
+.cart-actions { margin-top: 10px; }
+.remove-btn { background: #fff; border: 1px solid #e33; color: #e33; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+.cart-summary { display: flex; align-items: center; gap: 12px; padding: 16px; border-top: 1px solid #eee; }
+.total-label { font-weight: 600; }
+.total-value { font-weight: 700; }
+.clear-btn { background: #fff; border: 1px solid #888; color: #333; border-radius: 8px; padding: 8px 12px; cursor: pointer; }
+.checkout-btn { background: #2e7d32; color: #fff; border: none; border-radius: 8px; padding: 8px 16px; cursor: pointer; }

@@ -1,0 +1,284 @@
+.nothing {
+  width: 100%;
+  height: 74px;
+}
+
+.crop-container {
+  width: 100%;
+  height: 455px;
+  overflow: hidden;
+}
+
+.crop-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* This property sets the alignment to the top */
+}
+/* FarmerPage.css */
+.type-writer-container {
+  position: absolute;
+  top: 25%; /* Adjust as needed */
+  left: 10%; /* Adjust as needed */
+  max-width: 30%;
+  display: flex;
+}
+
+.writer {
+  font-size: 25px; /* Adjust font size */
+  font-weight: 700;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.categories-container {
+  display: flex; /* Use flexbox for layout */
+  align-items: center;
+  justify-content: center; /* Center align vertically */
+
+  /* Spreads out the two items in the container */
+
+  /* Optional: Add some space below if needed */
+}
+
+.request-product {
+  padding: 10px 15px; /* Adjust padding to reduce width */
+  border-radius: 10px;
+  background-color: hsl(49, 37%, 62%);
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  max-width: 250px; /* Set a maximum width */
+  overflow: hidden; /* Hide any content that exceeds the max-width */
+  white-space: nowrap;
+  /* Prevent wrapping of text */
+}
+
+.request-product:hover {
+  color: black;
+}
+
+.categories-div {
+  width: auto;
+  padding-right: 30px;
+}
+.first-word {
+  font-size: 24px;
+  color: black;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+.second-word {
+  font-size: 24px;
+  color: #79ac78;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+}
+
+/* Add this style to your CSS file */
+.product-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px; /* Adjust as needed, or use 'space-around' or 'space-evenly' */
+}
+.go-to-page {
+  font-size: 25px;
+  font-weight: 500px;
+  margin-right: 10px;
+  width: auto;
+  height: 50px;
+}
+
+.topic p {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 4px;
+  border: 4px solid #79ac78;
+  width: 300px;
+  padding-left: 30px;
+  border-radius: 0 15px 0 15px;
+  margin-top: 10px;
+  margin-left: 40px;
+}
+
+.orders-wrapper {
+  display: block;
+  padding-top: 30px;
+  padding-bottom: 70px;
+  position: relative; /* allow absolute positioning of arrows */
+  margin: 0 auto;
+  max-width: 1100px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.orders-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  justify-items: stretch;
+  width: 100%;
+}
+
+.view-all-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 200px;
+
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none; /* removes default underline for links */
+  transition: background-color 0.3s;
+}
+
+.view-all-button1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 200px;
+  margin-right: 50px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none; /* removes default underline for links */
+  transition: background-color 0.3s;
+}
+
+.view-all-button1:hover {
+  background-color: #79ac78;
+  color: #fff;
+}
+
+.view-all-button:hover {
+  background-color: #79ac78;
+  color: #fff;
+}
+
+.arrow-icon {
+  margin-left: 10px; /* space between the text and the icon */
+}
+
+.order-item,
+.order-item1 {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  min-height: 340px;
+  min-width: 280px; /* prevents ultra-narrow cards */
+}
+
+.order-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.order-item p,
+.order-item1 p {
+  margin: 6px 0;
+  line-height: 1.35;
+}
+
+.cart-button,
+.supply-button {
+  display: block;
+  margin-top: auto;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #79ac78; /* blue color for buttons, you can adjust as needed */
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out; /* smooth transition on hover */
+}
+
+.cart-button:hover,
+.supply-button:hover {
+  background-color: #0056b3; /* slightly darker shade on hover */
+}
+
+/* FontAwesome Icons */
+.fa-shopping-cart,
+.fa-truck {
+  margin-right: 5px;
+}
+.nothing2 {
+  margin-top: 40px;
+}
+
+.login-path-set {
+  text-decoration: none;
+}
+
+/* Carousel arrows for Seller's Orders */
+.orders-wrapper {
+  position: relative; /* allows absolute arrows */
+}
+
+.carousel-controls {
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 2; /* above cards */
+}
+
+.carousel-btn-left {
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+.carousel-btn-right {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+/* Base style retained from earlier */
+.carousel-btn {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: none;
+  background: #1e88ff;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+.carousel-btn:hover { filter: brightness(0.95); }
+.carousel-btn:disabled { background: #c7d6ea; cursor: not-allowed; }
+
+@media (max-width: 900px) {
+  .carousel-btn-left { left: 10px; }
+  .carousel-btn-right { right: 10px; }
+  .carousel-btn { width: 38px; height: 38px; }
+}
+@media (max-width: 640px) {
+  .orders-container { grid-template-columns: 1fr; }
+  .order-item, .order-item1 { min-height: 320px; }
+}

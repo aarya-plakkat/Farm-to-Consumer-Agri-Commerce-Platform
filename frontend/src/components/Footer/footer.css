@@ -1,0 +1,221 @@
+/* footer.css */
+
+.footer {
+  background-color: #79AC78;
+  width: 100%; /* Set width to 100% for responsiveness */
+  color: white;
+}
+
+.get-connected {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.get-connected-text {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.get-connected-span {
+  font-size: 18px;
+}
+
+.icon {
+  margin: 10px;
+  color: white;
+  font-size: 20px;
+}
+
+.container {
+  text-align: center;
+  margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    text-align: left !important; /* Use !important to ensure higher specificity */
+  }
+}
+
+.container-row {
+  display: flex;
+  flex-wrap: wrap; /* Wrap items to the next row if needed */
+}
+
+.container-row-column1,
+.container-row-column2,
+.container-row-column3 {
+  flex: 1; /* Take up available space */
+  max-width: calc(33.333% - 30px); /* 30px for margin between columns */
+  margin-right: 20px; /* Add margin between columns */
+  flex-direction: column;
+}
+
+.topic {
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.leaf {
+  padding-right: 10px;
+  font-size: 18px;
+}
+
+.leaf-para {
+  width: 270px;
+}
+
+.container-row-column1 {
+  margin-left: 10px; /* Add margin between columns */
+}
+
+.container-row-column2,
+.container-row-column3 {
+  margin-left: 20px; /* Add margin between columns */
+}
+
+.copyright {
+  text-align: center;
+  padding: 20px;
+  background-color: hsl(30, 27%, 53%);
+  color: white;
+}
+@media (max-width: 768px) {
+  .container {
+    text-align: center;
+  }
+  .container-row-column1,
+  .container-row-column2,
+  .container-row-column3 {
+    max-width: 100%; /* Set the maximum width to the full width */
+    margin-right: 0; /* Remove the right margin */
+  }
+}
+
+/* Styles for screens larger than 768px */
+@media (min-width: 768px) {
+  .container {
+    text-align: left;
+  }
+}
+
+/* Dark themed single-line footer bar */
+.footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: #0f172a; /* slate-900 */
+  color: #e5e7eb; /* gray-200 */
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.footer-left .brand {
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+}
+
+.footer-left .brand:hover {
+  color: #93c5fd; /* blue-300 */
+}
+
+.footer-left .separator {
+  margin: 0 0.25rem;
+  color: #64748b; /* slate-500 */
+}
+
+.footer-left .copyright {
+  color: inherit; /* match the surrounding footer text color */
+  background: transparent; /* ensure no highlight box appears */
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-links a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+.footer-links .divider {
+  color: #64748b;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-social a {
+  color: #e5e7eb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.footer-social a:hover {
+  color: #93c5fd;
+  background: rgba(148, 163, 184, 0.15); /* slate-400 alpha */
+  transform: translateY(-1px);
+}
+
+/* Responsive: stack items on small screens */
+@media (max-width: 640px) {
+  .footer-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .footer-links {
+    justify-content: flex-start;
+  }
+}
+
+/* Add bottom padding to body or main content to avoid overlap with fixed footer */
+:root {
+  --footer-height: 48px; /* approximate height of footer-bar */
+}
+
+body {
+  padding-bottom: var(--footer-height);
+}
+
+@media (max-width: 640px) {
+  :root { --footer-height: 80px; }
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "userRole": "farmer",
+    "fname": "Ganesh",
+    "lname": "V",
+    "email": "ganeshv@example.com",
+    "district": "Kandy",
+    "password": "farmerpass",
+    "primaryKey": "FARMER001"
+  },
+  {
+    "userRole": "farmer",
+    "fname": "Sita",
+    "lname": "R",
+    "email": "sitar@example.com",
+    "district": "Matale",
+    "password": "sitarpass",
+    "primaryKey": "FARMER002"
+  },
+  {
+    "userRole": "farmer",
+    "fname": "Lakshmi",
+    "lname": "N",
+    "email": "lakshmi.n@example.com",
+    "district": "Kurunegala",
+    "password": "lakshmipass",
+    "primaryKey": "FARMER003"
+  },
+  {
+    "userRole": "farmer",
+    "fname": "Ajith",
+    "lname": "Perera",
+    "email": "ajithp@example.com",
+    "district": "Anuradhapura",
+    "password": "ajithpass",
+    "primaryKey": "FARMER004"
+  },
+  {
+    "userRole": "seller",
+    "fname": "Aarya",
+    "lname": "El",
+    "email": "aaryael@example.com",
+    "district": "Colombo",
+    "password": "securepassword",
+    "primaryKey": "SELLER001"
+  },
+  {
+    "userRole": "seller",
+    "fname": "Ravi",
+    "lname": "Kumar",
+    "email": "ravik@example.com",
+    "district": "Galle",
+    "password": "ravipass",
+    "primaryKey": "SELLER002"
+  },
+  {
+    "userRole": "seller",
+    "fname": "Priya",
+    "lname": "Sen",
+    "email": "priyas@example.com",
+    "district": "Matara",
+    "password": "priyapass",
+    "primaryKey": "SELLER003"
+  },
+  {
+    "userRole": "admin",
+    "fname": "Admin",
+    "lname": "One",
+    "email": "admin1@example.com",
+    "district": "Colombo",
+    "password": "adminpass1",
+    "primaryKey": "ADMIN001"
+  },
+  {
+    "userRole": "admin",
+    "fname": "Admin",
+    "lname": "Two",
+    "email": "admin2@example.com",
+    "district": "Kandy",
+    "password": "adminpass2",
+    "primaryKey": "ADMIN002"
+  },
+  {
+    "userRole": "deliveryman",
+    "fname": "Sunil",
+    "lname": "Fernando",
+    "email": "sunilf@example.com",
+    "district": "Gampaha",
+    "password": "sunilpass",
+    "primaryKey": "DELIVERY001"
+  },
+  {
+    "userRole": "deliveryman",
+    "fname": "Kumar",
+    "lname": "Jayasinghe",
+    "email": "kumarj@example.com",
+    "district": "Kalutara",
+    "password": "kumarpass",
+    "primaryKey": "DELIVERY002"
+  },
+  {
+    "productName": "Tomato",
+    "quantity": 100,
+    "unit": "kg",
+    "ownerType": "farmer",
+    "ownerKey": "FARMER001"
+  },
+  {
+    "productName": "Potato",
+    "quantity": 50,
+    "unit": "kg",
+    "ownerType": "seller",
+    "ownerKey": "SELLER001"
+  },
+  {
+    "productName": "Carrot",
+    "quantity": 75,
+    "unit": "kg",
+    "ownerType": "farmer",
+    "ownerKey": "FARMER003"
+  },
+  {
+    "productName": "Onion",
+    "quantity": 120,
+    "unit": "kg",
+    "ownerType": "seller",
+    "ownerKey": "SELLER003"
+  }
+]

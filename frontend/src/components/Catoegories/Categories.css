@@ -1,0 +1,21 @@
+.image {
+  display: block;
+  width: 280px;
+  height: auto;
+  border-radius: 16px;
+  margin: 13px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.image-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.image:hover {
+  transform: scale(1.08);
+}
